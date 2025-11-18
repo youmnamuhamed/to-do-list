@@ -1,0 +1,70 @@
+body {
+  background: linear-gradient(135deg, #c3e5ff, #f8f9fa);
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+.todo-card {
+  width: 500px;
+  background: #ffffff;
+  border-radius: 20px !important;
+  border: none;
+}
+.todo-card h2 {
+  font-family: "Fredoka One", cursive;
+  font-size: 40px;
+  letter-spacing: 2px;
+  color: #4a70a9;
+}
+.input-custom {
+  border-radius: 12px;
+  border: 2px solid #4a70a9;
+  transition: 0.3s;
+}
+
+.input-custom:focus {
+  border-color: #4a70a9;
+  box-shadow: 0 0 8px #4a70a9;
+}
+
+.task-list .list-group-item {
+  border: none;
+  background: #f5f8ff;
+  margin-bottom: 10px;
+  padding: 14px 16px;
+  border-radius: 12px !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task-text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.task-btns i {
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-icon {
+  color: #dc3545;
+}
+
+.delete-icon:hover {
+  color: #b02a37;
+}
+
+.edit-icon {
+  margin-right: 15px;
+}
+
+.edit-icon:hover {
+  color: #4a70a9;
+}
+.todo-wrapper {
+  height: 100vh;
+  width: 100%;
+}

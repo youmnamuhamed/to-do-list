@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="todo-wrapper d-flex justify-content-center align-items-center">
+      <div class="todo-card p-4 rounded-4 shadow-lg">
+        <h2 class="text-center mb-4 fw-bold">To do List</h2>
+
+        <div class="d-flex gap-2 mb-3">
+          <input
+            id="my-input"
+            type="text"
+            class="form-control input-custom"
+            placeholder="Write a task..."
+          />
+          <button id="add-btn" class="btn btn-dark px-4" onclick="addTask()">
+            Add
+          </button>
+          <button
+            id="update-btn"
+            class="btn btn-light text-primary-emphasis px-4 d-none"
+            onclick="editTask()"
+          >
+            Update
+          </button>
+        </div>
+
+        <ul id="my-table" class="list-group task-list">
+          <li class="list-group-item">
+            <span class="task-text"></span>
+
+            <div class="task-btns">
+              <i
+                class="fa-solid fa-pen-to-square edit-icon text-primary-emphasis"
+              ></i>
+              <i class="fa-solid fa-trash delete-icon"></i>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
